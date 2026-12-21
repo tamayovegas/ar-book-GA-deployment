@@ -1,0 +1,170 @@
+{
+  "models": [
+    {
+      "name": "blue1.glb",
+      "original": 2834544,
+      "optimized": 360836,
+      "cold_bytes": 1168329,
+      "animations": 0
+    },
+    {
+      "name": "blue2.glb",
+      "original": 2357952,
+      "optimized": 265384,
+      "cold_bytes": 898175,
+      "animations": 0
+    },
+    {
+      "name": "blue3.glb",
+      "original": 2354892,
+      "optimized": 262316,
+      "cold_bytes": 895107,
+      "animations": 0
+    },
+    {
+      "name": "characters-complete1.glb",
+      "original": 9597924,
+      "optimized": 1016228,
+      "cold_bytes": 4876934,
+      "animations": 0
+    },
+    {
+      "name": "characters-complete2.glb",
+      "original": 5628112,
+      "optimized": 634752,
+      "cold_bytes": 2723719,
+      "animations": 0
+    },
+    {
+      "name": "penguin1.glb",
+      "original": 4459376,
+      "optimized": 524772,
+      "cold_bytes": 1729938,
+      "animations": 0
+    },
+    {
+      "name": "penguin2.glb",
+      "original": 2923224,
+      "optimized": 348368,
+      "cold_bytes": 1145920,
+      "animations": 0
+    },
+    {
+      "name": "penguin3.glb",
+      "original": 4234452,
+      "optimized": 436560,
+      "cold_bytes": 2083365,
+      "animations": 0
+    },
+    {
+      "name": "turtle1.glb",
+      "original": 3637376,
+      "optimized": 440224,
+      "cold_bytes": 1507544,
+      "animations": 0
+    },
+    {
+      "name": "turtle2.glb",
+      "original": 3637088,
+      "optimized": 439940,
+      "cold_bytes": 1507260,
+      "animations": 0
+    },
+    {
+      "name": "turtle3.glb",
+      "original": 2387752,
+      "optimized": 266440,
+      "cold_bytes": 924244,
+      "animations": 0
+    }
+  ],
+  "original_bytes": 44052692,
+  "optimized_total_bytes": 9575563,
+  "unique_texture_count": 14,
+  "texture_variants": [
+    {
+      "file": "88e74ef6bc6fad722a10f6be.jpg",
+      "original": 614666,
+      "optimized": 173292,
+      "psnr_db": 49.83
+    },
+    {
+      "file": "e7bf3b19b81500fc2ca713ea.jpg",
+      "original": 568207,
+      "optimized": 189021,
+      "psnr_db": 48.49
+    },
+    {
+      "file": "24d3fd6bfc840f079ac5f947.jpg",
+      "original": 680683,
+      "optimized": 272729,
+      "psnr_db": 46.28
+    },
+    {
+      "file": "5235c76dc83c430d088c7f5a.jpg",
+      "original": 609955,
+      "optimized": 172451,
+      "psnr_db": 49.9
+    },
+    {
+      "file": "f0cb5dd196a576a309fa341e.jpg",
+      "original": 867798,
+      "optimized": 287048,
+      "psnr_db": 46.69
+    },
+    {
+      "file": "6822a63b4ff004bdb2700b5f.jpg",
+      "original": 1116259,
+      "optimized": 460736,
+      "psnr_db": 43.01
+    },
+    {
+      "file": "49721e9daabba5b3c27db488.jpg",
+      "original": 1791248,
+      "optimized": 1038274,
+      "psnr_db": 44.62
+    },
+    {
+      "file": "f7906a988f7bc91032dbbe09.jpg",
+      "original": 664980,
+      "optimized": 209206,
+      "psnr_db": 48.68
+    },
+    {
+      "file": "33ef08bd166f33fcfbcda3cb.jpg",
+      "original": 1279279,
+      "optimized": 825662,
+      "psnr_db": 46.34
+    },
+    {
+      "file": "5252a9db71eea5ee13f056c8.jpg",
+      "original": 507531,
+      "optimized": 220495,
+      "psnr_db": 46.78
+    },
+    {
+      "file": "61fed31d5b8b632ab33ebf09.jpg",
+      "original": 495264,
+      "optimized": 185084,
+      "psnr_db": 48.91
+    },
+    {
+      "file": "ae57384fd9aa461693041571.jpg",
+      "original": 528700,
+      "optimized": 149032,
+      "psnr_db": 50.15
+    },
+    {
+      "file": "eea9fd047f721dbdd19f70b7.jpg",
+      "original": 694667,
+      "optimized": 198408,
+      "psnr_db": 49.11
+    },
+    {
+      "file": "e20942827f3990382c534ab4.jpg",
+      "original": 643412,
+      "optimized": 198305,
+      "psnr_db": 49.0
+    }
+  ]
+}
